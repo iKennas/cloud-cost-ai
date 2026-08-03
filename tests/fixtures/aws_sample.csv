@@ -1,0 +1,7 @@
+lineItem/ProductCode,lineItem/UnblendedCost,product/ProductName,product/region
+AmazonEC2,420.50,Amazon Elastic Compute Cloud,us-east-1
+AmazonEC2,180.25,Amazon Elastic Compute Cloud,us-west-2
+AmazonRDS,210.00,Amazon Relational Database Service,us-east-1
+AmazonS3,85.30,Amazon Simple Storage Service,us-east-1
+AmazonNATGateway,96.00,NAT Gateway,us-east-1
+AWSLambda,12.40,AWS Lambda,us-east-1

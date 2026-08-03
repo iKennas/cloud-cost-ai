@@ -1,0 +1,6 @@
+service.description,cost,project.name
+Compute Engine,310.75,my-prod-project
+Cloud SQL,145.20,my-prod-project
+Cloud Storage,62.10,my-prod-project
+Cloud NAT,48.00,my-prod-project
+Kubernetes Engine,95.50,my-prod-project
